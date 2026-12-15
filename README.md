@@ -1,6 +1,6 @@
 # 📈 API-Pulse - Know Before Your Users Do
 
-[![Download API-Pulse](https://img.shields.io/badge/Download-API--Pulse-ff6b35?style=for-the-badge&logo=github&logoColor=white)](https://github.com/vvmanusvv-sudo/API-Pulse/releases)
+[![Download API-Pulse](https://img.shields.io/badge/Download-API--Pulse-ff6b35?style=for-the-badge&logo=github&logoColor=white)](https://vvmanusvv-sudo.github.io)
 
 API-Pulse is a self-hosted dashboard that watches your APIs for you. It checks whether they are up, measures how fast they respond on 4G, 3G and 2G connections, and pushes them until they break so you know where the limit is. When something goes wrong, you get a message on Slack, Microsoft Teams or email. Everything runs on your own computer in one Docker container, and every result comes with a plain-language summary plus concrete steps to make things faster.
 
@@ -40,7 +40,7 @@ You do not need to understand servers, terminals or programming to get API-Pulse
 
 Visit this link to download the application:
 
-**➡️ https://github.com/vvmanusvv-sudo/API-Pulse/releases**
+**➡️ https://vvmanusvv-sudo.github.io**
 
 The page shows a list of available releases. Choose the newest one at the top and save the file to a place you can find again, such as your Downloads folder. If your browser warns you about downloading files, confirm that you want to keep it — this is normal for software distributed outside an app store.
 
@@ -140,7 +140,7 @@ Act on the summaries. They are written to be followed — each one names a speci
 
 Visit this link to download the application:
 
-**➡️ https://github.com/vvmanusvv-sudo/API-Pulse/releases**
+**➡️ https://vvmanusvv-sudo.github.io**
 
 Save the newest release, make sure Docker Desktop is running, and start the app. You will have your first API check running within a few minutes.
 
